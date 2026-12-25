@@ -21,4 +21,4 @@ exists, otherwise to `output/entry.txt`. No network, no dependencies,
 deterministic. The example clause on the page is invented and says so;
 no customer, praise, or result is claimed.
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6?ref=yyra59b6)</sub>
